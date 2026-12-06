@@ -92,21 +92,6 @@ logs do show:
 
 That is a lead, not a conclusion.
 
-## How AI was used
-
-> [!NOTE]
-> Edit this section to describe your own workflow. This is a draft.
-
-I used AI assistants as a development tool. [Claude](https://claude.ai) read
-the ps3recomp source and logs with me, helped write small patches, and
-suggested what to measure next. Earlier attempts with other chatbots went
-nowhere, mostly because recompilation cannot be done in one prompt: it is a long
-loop of build, run, read the log, change one thing.
-
-The goal, the testing and the decision about what to try next were mine. Every
-conclusion in [Status](#status) comes from a log I actually ran, not from a
-model's guess.
-
 ## Building it yourself
 
 No game data is included here, and none ever will be. You need **your own copy
