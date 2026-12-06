@@ -1,12 +1,5 @@
-<!--
-  Placeholders to replace before publishing:
-    <your-username>, <your-repo>, the logo path, the Discord link, the LICENSE choice.
-  Delete this comment when done.
--->
-
 <p align="center">
   <img src="docs/Logo.png" alt="Summonride Recompiled" width="520">
-  <b><font size="6">Summonride! Recompiled</font></b>
 </p>
 
 <p align="center">
@@ -16,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/<your-username>/<your-repo>/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/<your-username>/<your-repo>?style=for-the-badge&logo=github"></a>
-  <a href="https://github.com/<your-username>/<your-repo>/issues"><img alt="Issues" src="https://img.shields.io/github/issues/<your-username>/<your-repo>?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Nafars24/SummonRide-Recomp/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/<your-username>/<your-repo>?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Nafars24/SummonRide-Recomp/issues"><img alt="Issues" src="https://img.shields.io/github/issues/<your-username>/<your-repo>?style=for-the-badge&logo=github"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-early_experiment-orange?style=for-the-badge">
 </p>
 
@@ -279,4 +272,4 @@ Productions, or Sony. All trademarks belong to their owners.
 
 Nothing here is sold, and nobody should ask you for money for it.
 
-Built by [<your-username>](https://github.com/<your-username>).
+Built by [Nafars24](https://github.com/Nafars24).
