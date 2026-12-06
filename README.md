@@ -5,8 +5,8 @@
 -->
 
 <p align="center">
-  <!-- <img src="docs/logo.png" alt="Summonride Recompiled" width="520"> -->
-  <b><font size="6">Kamen Rider: Summonride! Recompiled</font></b>
+  <img src="docs/Logo.png" alt="Summonride Recompiled" width="520">
+  <b><font size="6">Summonride! Recompiled</font></b>
 </p>
 
 <p align="center">
